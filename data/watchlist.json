@@ -11,16 +11,16 @@
       "原料药",
       "减肥药"
     ],
-    "price": 12.76,
-    "prev_close": 12.88,
-    "change_pct": -0.93,
+    "price": 12.59,
+    "prev_close": 12.63,
+    "change_pct": -0.32,
     "change_5d": -4.7,
     "change_20d": -5.97,
     "change_60d": -2.69,
     "volume": 177569.0,
-    "turnover_pct": 1.17,
-    "pe_ttm": 12.29,
-    "pb": 1.58,
+    "turnover_pct": 1.39,
+    "pe_ttm": 12.13,
+    "pb": 1.56,
     "market_cap": 150.6,
     "ma10": 12.49,
     "above_ma10": false,
@@ -54,9 +54,9 @@
       "防御持有"
     ],
     "buy_low_base": 12.0,
-    "gap_pct": 6.33,
+    "gap_pct": 4.92,
     "entry_type": "wait",
-    "price_status": "轻微踏空（+6.3%）",
+    "price_status": "轻微踏空（+4.9%）",
     "reprice_reason": "涨离买点未超15%，维持原买点观察，不重估（纪律优先，不追高）",
     "trailing_stop_suggestion": null,
     "_buf": 17.43,
@@ -64,7 +64,7 @@
     "chg_20d": -0.7,
     "chg_60d": 11.83,
     "chg_10d": 2.08,
-    "_quote_date": "2026-12-15"
+    "_quote_date": "2026-12-21"
   },
   {
     "code": "sz000823",
@@ -78,9 +78,9 @@
       "AI算力",
       "汽车电子"
     ],
-    "price": 19.74,
-    "prev_close": 19.99,
-    "change_pct": -1.25,
+    "price": 20.56,
+    "prev_close": 20.1,
+    "change_pct": 2.29,
     "change_5d": 22.2,
     "change_20d": 32.19,
     "change_60d": 53.21,
@@ -89,9 +89,9 @@
     "chg_20d": 18.63,
     "chg_60d": -12.77,
     "volume": 1684541,
-    "turnover_pct": 9.93,
-    "pe_ttm": 29.64,
-    "pb": 2.02,
+    "turnover_pct": 9.77,
+    "pe_ttm": 30.87,
+    "pb": 2.1,
     "market_cap": 117.44,
     "ma10": 21.2,
     "above_ma10": false,
@@ -126,13 +126,13 @@
       "PE29.64偏高"
     ],
     "buy_low_base": 21.5,
-    "gap_pct": -8.19,
+    "gap_pct": -4.37,
     "entry_type": "wait",
     "price_status": "低于买点，维持等回踩",
     "reprice_reason": "现价在买点下方或附近，原买点有效，维持等待回踩",
     "trailing_stop_suggestion": null,
     "reprice_date": "2026-12-02",
-    "_quote_date": "2026-12-15"
+    "_quote_date": "2026-12-21"
   },
   {
     "code": "sh600460",
@@ -146,12 +146,12 @@
       "IGBT",
       "集成电路"
     ],
-    "price": 23.43,
-    "prev_close": 23.11,
-    "change_pct": 1.38,
-    "turnover_pct": 3.0,
-    "pe_ttm": 66.85,
-    "pb": 3.15,
+    "price": 23.18,
+    "prev_close": 23.02,
+    "change_pct": 0.7,
+    "turnover_pct": 1.83,
+    "pe_ttm": 66.14,
+    "pb": 3.12,
     "market_cap": 389.89,
     "chg_5d": -4.33,
     "chg_10d": -1.97,
@@ -190,11 +190,11 @@
       "板块20日涨幅已大"
     ],
     "buy_low_base": 22.5,
-    "gap_pct": 4.13,
+    "gap_pct": 3.02,
     "entry_type": "wait",
-    "price_status": "轻微踏空（+4.1%）",
+    "price_status": "轻微踏空（+3.0%）",
     "reprice_reason": "涨离买点未超15%，维持原买点观察，不重估（纪律优先，不追高）",
     "trailing_stop_suggestion": null,
-    "_quote_date": "2026-12-15"
+    "_quote_date": "2026-12-21"
   }
 ]
